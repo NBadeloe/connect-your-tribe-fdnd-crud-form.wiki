@@ -13,5 +13,7 @@ We begonnen met het schetsen van onze ideeën.
 
 ## Emona's Schetsen
 ![schets](https://github.com/NBadeloe/connect-your-tribe-fdnd-crud-form/blob/main/wiki_images/Schermafbeelding%202022-03-02%20om%2001.19.30.png)
+![schets emona](https://github.com/NBadeloe/connect-your-tribe-fdnd-crud-form/blob/main/wiki_images/Schermafbeelding%202022-03-02%20om%2011.02.19.png)
+
 
 
