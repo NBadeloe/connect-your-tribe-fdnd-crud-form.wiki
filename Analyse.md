@@ -10,7 +10,7 @@ Uiteindelijk hebben we gekozen voor het jaarboek idee. Het resultaat hebben we z
 ![jaarboek](https://github.com/NBadeloe/connect-your-tribe-fdnd-crud-form/blob/main/wiki_images/Schermafbeelding%202022-03-03%20om%2016.53.39.png)
 [Schetsen](https://github.com/NBadeloe/connect-your-tribe-fdnd-crud-form/wiki/Ontwerp#navigeer-door-het-ontwerpfase-heen).
 
-
+Het maken van een taken verdeling ... [Bouwen](https://github.com/NBadeloe/connect-your-tribe-fdnd-crud-form/wiki/Bouwen#bouwen)
 
 
 
