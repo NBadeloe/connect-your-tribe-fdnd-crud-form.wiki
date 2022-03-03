@@ -23,6 +23,7 @@ We begonnen met het schetsen van onze ideeën. Na het zien van alle resultaten h
 
 ## Figma
 Na een idee te hebben zijn we het gaan verwerken in Figma. In het Figma bestand zijn we gaan spelen met verschillende mogelijkheden als style en lay-out. Dit zorgt ook wel voor een duidelijker overzicht van het ontwerp.
+[Figma](https://www.figma.com/file/rAkDIEfbxQd1noNDhtinAd/SQUADPAGE?node-id=0%3A1)
 ![figma](https://github.com/NBadeloe/connect-your-tribe-fdnd-crud-form/blob/main/wiki_images/Schermafbeelding%202022-03-02%20om%2011.16.03.png)
 ![figma](https://github.com/NBadeloe/connect-your-tribe-fdnd-crud-form/blob/main/wiki_images/Schermafbeelding%202022-03-02%20om%2012.02.52.png)
 ![figma](https://github.com/NBadeloe/connect-your-tribe-fdnd-crud-form/blob/main/wiki_images/Schermafbeelding%202022-03-02%20om%2012.11.04.png)
